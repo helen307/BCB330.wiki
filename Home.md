@@ -1,0 +1,3 @@
+BCB330 Journal
+* [Notes Template](https://github.com/bcb420-2020/student_helen307/wiki/template)
+* [Expression Data Background](https://github.com/helen307/BCB330/wiki/background_1)
