@@ -7,3 +7,4 @@ BCB330 Journal
 * [GSE64318_workflow - adrenal gland](https://github.com/helen307/BCB330/wiki/GSE64318)
 * [GSE28423_workflow - bone](https://github.com/helen307/BCB330/wiki/GSE28423)
 * [GSE31376_workflow - bone marrow](https://github.com/helen307/BCB330/wiki/GSE31376)
+* [GSE21036_workflow - prostate](https://github.com/helen307/BCB330/wiki/GSE21036)
