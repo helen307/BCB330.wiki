@@ -8,7 +8,7 @@
 | heart | GSE28954 | Agilent | 7 | 13616 |
 | kidney |  | | | |
 | lung |  | | | |
-| mammary gland | GSE45666 | Agilent | | |
+| mammary gland | GSE45666 | Agilent | 15 | 13616 |
 | ovary | GSE83693 | Agilent | | |
 | pancreas |  | | | |
 | placenta | GSE29100 | | | |
