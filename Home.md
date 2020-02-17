@@ -7,4 +7,4 @@ BCB330 Journal
 * [GSE64318_workflow - prostate](https://github.com/helen307/BCB330/wiki/GSE64318)
 * [GSE28423_workflow - bone](https://github.com/helen307/BCB330/wiki/GSE28423)
 * [GSE31376_workflow - bone marrow](https://github.com/helen307/BCB330/wiki/GSE31376)
-* [GSE136547_workflow - prostate](https://github.com/helen307/BCB330/wiki/GSE136547)
+* [GSE136547_workflow - heart](https://github.com/helen307/BCB330/wiki/GSE136547)
