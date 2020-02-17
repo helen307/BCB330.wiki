@@ -9,3 +9,4 @@ BCB330 Journal
 * [GSE31376_workflow - bone marrow](https://github.com/helen307/BCB330/wiki/GSE31376)
 * [GSE136547_workflow - heart](https://github.com/helen307/BCB330/wiki/GSE136547)
 * [GSE45666_workflow - mammary gland](https://github.com/helen307/BCB330/wiki/GSE45666)
+* [GSE48485_workflow - ovary](https://github.com/helen307/BCB330/wiki/GSE48485)
