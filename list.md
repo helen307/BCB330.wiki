@@ -9,7 +9,7 @@
 | kidney |  | | | |
 | lung |  | | | |
 | mammary gland | GSE45666 | Agilent | 15 | 13616 |
-| ovary | GSE48485 | Agilent | | |
+| ovary | GSE48485 | Agilent | 5 | 14192 |
 | pancreas |  | | | |
 | placenta | GSE29100 | | | |
 | prostate | GSE21036/64318 | Agilent | | |
