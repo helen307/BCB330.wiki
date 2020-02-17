@@ -1,18 +1,18 @@
-| TISSUE | SERIES |
-| ------------- | ------------- |
-| adipose tissue	| |
-| adrenal gland |	GSE64318 |
-| bone | GSE28423 |
-| bone marrow | GSE31376 |
-| brain |  |
-| heart | GSE136547 |
-| kidney |  |
-| lung |  |
-| mammary gland | GSE45666 |
-| ovary | GSE83693 |
-| pancreas |  |
-| placenta | GSE29100 |
-| prostate | GSE21036 |
-| salivary gland | GSE41268 |
-| skeletal muscle |  |
-uterus | 
+| TISSUE | SERIES | METHOD |
+| ------------- | ------------- | ------------- |
+| adipose tissue	| | |
+| adrenal gland | | |
+| bone | GSE28423 | Agilent |
+| bone marrow | GSE31376 | Agilent |
+| brain |  | |
+| heart | GSE136547 | Agilent |
+| kidney |  | |
+| lung |  | |
+| mammary gland | GSE45666 | Agilent |
+| ovary | GSE83693 | Agilent |
+| pancreas |  | |
+| placenta | GSE29100 | |
+| prostate | GSE21036/64318 | Agilent |
+| salivary gland | GSE41268 | Agilent |
+| skeletal muscle |  | 
+| uterus |  | |
