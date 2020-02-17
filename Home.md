@@ -5,3 +5,4 @@ BCB330 Journal
 * [List to include](https://github.com/helen307/BCB330/wiki/list)
 * [GSE64318_workflow](https://github.com/helen307/BCB330/wiki/GSE64318)
 * [GSE28423_workflow](https://github.com/helen307/BCB330/wiki/GSE28423)
+* [GSE31376_workflow](https://github.com/helen307/BCB330/wiki/GSE31376)
