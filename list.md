@@ -6,7 +6,7 @@
 | bone marrow | GSE31376 | Agilent | | |
 | brain |  | | | |
 | heart | GSE28954 | Agilent | 7 | 13616 |
-| kidney |  | | | |
+| kidney | GSE28283 | Agilent | 3 | 13616 |
 | lung |  | | | |
 | mammary gland | GSE45666 | Agilent | 15 | 13616 |
 | ovary | GSE48485 | Agilent | 5 | 14192 |
