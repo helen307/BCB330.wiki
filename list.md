@@ -16,9 +16,12 @@
 | salivary gland | GSE41268 | Agilent | | |
 | skeletal muscle |  |  | |
 | uterus |  | | | |
-| amygdala |  | | | |
-| dorsa root ganglia |  | | | |
-| pituitary gland |  | | | |
-| small intestine |  | | | |
-| spleen |  | | | |
-| testes |  | | | |
+# 0 data
+| TISSUE | SERIES |
+| ------------- | ------------- |
+| amygdala |  |
+| dorsa root ganglia |  |
+| pituitary gland |  |
+| small intestine |  |
+| spleen |  |
+| testes |  |
