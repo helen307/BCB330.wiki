@@ -1,7 +1,7 @@
 | TISSUE | SERIES | METHOD | NORMAL SAMPLES | # hsa miR |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | adipose tissue	| | | | |
-| adrenal gland | | | | |
+| adrenal gland | GSE64318 | Agilent | | |
 | bone | GSE28423 | Agilent | | |
 | bone marrow | GSE31376 | Agilent | | |
 | brain |  | | | |
