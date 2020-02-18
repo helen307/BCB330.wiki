@@ -10,7 +10,7 @@
 | lung |  | | | |
 | mammary gland | GSE45666 | Agilent | 15 | 13616 |
 | ovary | GSE48485 | Agilent | 5 | 14192 |
-| pancreas |  | | | |
+| pancreas | GSE43796 | Agilent | 5 |  48200|
 | placenta | GSE29100 | Agilent | 6 | 9800 |
 | prostate | GSE21036/64318 | Agilent | | |
 | salivary gland | GSE41268 | Agilent | | |
