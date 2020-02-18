@@ -12,3 +12,4 @@ BCB330 Journal
 * [GSE48485_workflow - ovary](https://github.com/helen307/BCB330/wiki/GSE48485)
 * [GSE28283_workflow - kidney](https://github.com/helen307/BCB330/wiki/GSE28283)
 * [GSE43796_workflow - pancreas](https://github.com/helen307/BCB330/wiki/GSE43796)
+* [GSE48414_workflow - pancreas](https://github.com/helen307/BCB330/wiki/GSE48414)
