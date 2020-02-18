@@ -16,7 +16,7 @@
 | salivary gland | GSE41268 | Agilent | | |
 | skeletal muscle |  |  | |
 | uterus |  | | | |
-# 0 data
+# Absolutely no results for..
 | TISSUE | SERIES |
 | ------------- | ------------- |
 | amygdala |  |
