@@ -1,6 +1,6 @@
-| TISSUE | SERIES | METHOD | NORMAL SAMPLES | # hsa miR |
+| TISSUE | SERIES | METHOD | DISEASE SAMPLES | # hsa miR |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| adenocarcinoma	| | | | |
+| adenocarcinoma | GSE48414 | Agilent | 11 | 55682 |
 | squamous cell carcinoma |  | | | |
 | glioblastoma multiforme |  | | | |
 | melanoma |  | | | |
