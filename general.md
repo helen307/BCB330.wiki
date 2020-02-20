@@ -1,4 +1,14 @@
 # General workflow
+1. A list of all the platforms
+2. Choose the best normalization method (eg.  miRNA-seq -> edgeR; affymetrix -> affy; Agilent -> LIMMA)
+  * Some are already normalized?
+3. "Threshold" expression to decide if a microRNA is expressed (1) or not expressed (0) in one tissue.
+  * Threshold: 
+4. Separate known and novel microRNAs if the datasets contain both
+  * Get human miRNAs from each series
+5. Merge into one table
+
+# Read, select, define
 * select only the normal samples
 * read agilent files 
 * Remove the bright and dark corner positive controls
