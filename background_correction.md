@@ -12,5 +12,8 @@
 # Progress
 * Understood why my approach of using "normexp" did not yield the correct answer: I chose all the normal files, so there should not be any DE, which is what "normexp" dedicates in doing
 * I should delete the optional parameter and try again plotting the density plots.
+# Normalization Between Arrays
+* Notice that it is important to know how background correction was handled.  Avoid missing values in log-ratios which might arise from negative or zero corrected intensities
+  * suggested: `RG.b <- backgroundCorrect(RG,method="minimum")`
 # Reference
 Chapter 6 from: https://bioconductor.org/packages/release/bioc/vignettes/limma/inst/doc/usersguide.pdf
