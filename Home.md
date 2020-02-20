@@ -2,8 +2,9 @@
 ## General Notes
 * [Expression Data Background](https://github.com/helen307/BCB330/wiki/background_1)
 * [Normalization Microarray](https://github.com/helen307/BCB330/wiki/background_2)
-* [Journal Club](https://github.com/helen307/BCB330/wiki/journal_club)
 * [General Workflow](https://github.com/helen307/BCB330/wiki/general)
+## Journal Club
+* [Journal Club](https://github.com/helen307/BCB330/wiki/journal_club)
 ## Normal tissues
 * [Normal Tissue List](https://github.com/helen307/BCB330/wiki/list)
 * [GSE64318_workflow - prostate](https://github.com/helen307/BCB330/wiki/GSE64318)
