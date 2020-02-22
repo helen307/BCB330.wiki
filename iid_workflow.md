@@ -1,5 +1,6 @@
 # Date
 * 2020-02-22
+* Expected to finish by the end of the day
 # Goal
 * Learn how to use API to get data from IID
 * Expected to be straightforward.
