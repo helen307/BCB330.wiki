@@ -21,7 +21,8 @@
 ## Disease Tissues
 * [Disease Tissue List](https://github.com/helen307/BCB330/wiki/list_disease)
 * [GSE119268_workflow - adenocarcinoma](https://github.com/helen307/BCB330/wiki/GSE119268)
-## Database
+## Use IID
+* [gene-gene interaction workflow](https://github.com/helen307/BCB330/wiki/iid_workflow)
 ## (Pathway analysis)
 * 2 miRNA and 2 target
 * head of the pathway? Multiple pathways?
