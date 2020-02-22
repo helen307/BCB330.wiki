@@ -1,0 +1,32 @@
+# Date
+* 2020-02-22
+# General workflow
+1. Make a big table of miRNA-tissue
+
+| | tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| miR 1 | 0/1| | | | |
+| miR 2 | | | | | |
+| miR 3 | | | | | |
+| miR 4 | | | | | |
+| ... | | | | | |
+
+2. Use [IID](http://iid.ophid.utoronto.ca) to find gene-gene interactions under each tissue, and create a table like:
+* IID: search gene-gene interactions with tissue specificity (normal + disease)
+
+| tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| gene1-gene2 | gene3-gene4| | | |
+| gene4-gene5 | gene5-gene6| | | |
+| ... | | | | |
+
+3. Use [mirDIP 4.1](http://ophid.utoronto.ca/mirDIP/) to search for the miRNAs that are associated with each each in step 2's table, and create a table like. Classify if the miRNA-gene interaction in mirDIP under tissues.
+* mirDIP: search miRNA-gene interaction, contains __confidence level__ option
+
+| tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| associated miRNA in table 2 | | | | |
+| | | | | |
+| ... | | | | |
+
+4. Filter out the miRNAs using table 1.
