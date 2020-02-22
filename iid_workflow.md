@@ -1,0 +1,10 @@
+# Date
+* 2020-02-22
+# Goal
+* Learn how to use API to get data from IID
+* Expected to be straightforward.
+# Workflow
+1. Get API, run in R
+2. Find ALL gene-gene interactions in each of the tissues.
+3. store them in a table.
+# Progress
