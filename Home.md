@@ -2,7 +2,8 @@
 ## General Notes
 * [Expression Data Background](https://github.com/helen307/BCB330/wiki/background_1)
 * [Background Correction](https://github.com/helen307/BCB330/wiki/background_correction)
-* [General Workflow](https://github.com/helen307/BCB330/wiki/general)
+* [General Workflow - Overall](https://github.com/helen307/BCB330/wiki/general_overall)
+* [General Workflow - miR tissue specificity](https://github.com/helen307/BCB330/wiki/general)
 ## Journal Club
 * DUE: 2020-03-02
 * [Journal Club](https://github.com/helen307/BCB330/wiki/journal_club)
