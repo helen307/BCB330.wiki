@@ -9,3 +9,4 @@
 2. Find ALL gene-gene interactions in each of the tissues.
 3. store them in a table.
 # Progress
+* Only stored HUGO gene symbols because that is what mirDIP 4.1 uses.
