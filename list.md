@@ -5,7 +5,7 @@
 | bone | GSE28423 | GPL8227 | Agilent | | | |
 | bone marrow | GSE31376 | GPL8227 | Agilent | | | |
 | brain |  | | | | | |
-| heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | |
+| heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ |
 | kidney | GSE28283 | GPL10850 | Agilent | 3 | 13616 | |
 | lung | GSE48414 | GPL16770 | Agilent | 5 | 48200 | |
 | mammary gland | GSE45666 | GPL14767| Agilent | 15 | 13616 | |
