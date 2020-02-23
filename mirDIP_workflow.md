@@ -10,3 +10,4 @@
 * Copy pasted the API of mirDIP 4.1 into R
 * There are examples to run
 * It needs to be comma delimited!
+* How to convert the result into tab delimited file that can be saved?
