@@ -5,4 +5,14 @@
 # General workflow
 * Redefine my table from pt 1 by users' choice of threshold - DONE
   * The table from pt 1 filtered out all the 0s, and everything else remained.
-* Go through each return miRNA from mirDIP, and 
+  * Filter out the microRNAs from mirDIP by new table that contains the SUM_USER
+# Progress
+* Go through each return miRNA from mirDIP, 
+  * if the Mirna is in the new table, 
+     * if the new table is 0
+        * exclude the Mirna from mirDIP
+     * else the new table is 1
+        * write to : mirDIP filtered table
+  * Therefore, we will have a mirDIP filtered table that contains verified microRNAs and a table that contains non-verified (that are not in the experiment)
+* Get the two tables
+  
