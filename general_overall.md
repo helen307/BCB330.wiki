@@ -41,4 +41,4 @@
 | | | | | |
 | ... | | | | |
 
-4. Filter out the miRNAs using table 1.
+4. Use step 1 to define each microRNA in step 3
