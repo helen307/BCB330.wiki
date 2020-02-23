@@ -6,6 +6,12 @@
   * Specify miRNAs and find all tissues in which individual miRNAs are expressed
   * Select a set of tissues and identify information about expression of the user-specified miRNAs.
   * (both normal and disease-related tissue should be considered)
+# Notes
+* Big picture
+  * The miRNAs in each tissue that I found is _experimental_
+  * The miRNAs found by mirDIP is _theoretical_
+    * It is collected across 30 different sources
+  * Therefore my job is to define the miRNA by mirDIP: which tissue is it in? By adding experimental data onto it.
 # General workflow
 1. Make a big table of miRNA-tissue
 
