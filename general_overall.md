@@ -1,5 +1,11 @@
 # Date
 * 2020-02-22
+# General Purpose
+* Update IID
+  * Filter available predictions at a specific confidence level and filter for specific tissues only
+  * Specify miRNAs and find all tissues in which individual miRNAs are expressed
+  * Select a set of tissues and identify information about expression of the user-specified miRNAs.
+  * (both normal and disease-related tissue should be considered)
 # General workflow
 1. Make a big table of miRNA-tissue
 
