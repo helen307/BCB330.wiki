@@ -24,7 +24,17 @@
 | ... | | | | |
 
 3. User specify **miRNAs**, return **all tissues** in which miRNAs are expression
-  * **KEY IDEA**: 
+  * **KEY IDEA**: should I keep track of another table that contains all the microRNAs and in another column, store all the tissues they are in. (o.w. will be a long search time?)
+
+| miRNA | tissues |
+| ------------- | ------------- |
+| verified miRNA1  | tissue 1, tissue 2, tissue 3|
+| verified miRNA2  | tissue 2, tissue 4|
+| ... | |
+
+4. User select a **set of tissues + set of miRNAs**, return **expression information**
+  * **KEY IDEA**: this is a smaller set of the problem in both task 2 and 3.
+  * come back and solve this after solving task 2 and 3!
 # General workflow
 1. Make a big table of miRNA-tissue
 
