@@ -2,9 +2,11 @@
 * 2020-02-22
 # General Purpose
 * Update mirDIP
-  * Filter available predictions at a specific confidence level and filter for specific tissues only
-  * Specify miRNAs and find all tissues in which individual miRNAs are expressed
-  * Select a set of tissues and identify information about expression of the user-specified miRNAs.
+  * User specify confidence level, return all interactions that are under that confidence level
+    * mirDIP contains this feature
+  * User select tissues, return all microRNA under that tissue
+  * User specify miRNAs, return all tissues in which miRNAs are expression
+  * User select a set of tissues, return information of the expression of the user-specified miRNAs.
   * (both normal and disease-related tissue should be considered)
 # Notes
 * Big picture
