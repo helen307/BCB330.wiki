@@ -2,11 +2,11 @@
 * 2020-02-22
 # General Purpose
 * Update mirDIP
-  * User specify confidence level, return all interactions that are under that confidence level
+  * User specify **confidence level**, return **all interactions** that are under that confidence level
     * mirDIP contains this feature
-  * User select tissues, return all microRNA under that tissue
-  * User specify miRNAs, return all tissues in which miRNAs are expression
-  * User select a set of tissues, return information of the expression of the user-specified miRNAs.
+  * User select **tissues**, return **all miRNA** under that tissue
+  * User specify **miRNAs**, return **all tissues** in which miRNAs are expression
+  * User select a **set of tissues + miRNAs**, return **expression information**
 # Notes
 * Big picture
   * The miRNAs in each tissue that I found is _experimental_
