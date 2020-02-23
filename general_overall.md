@@ -38,7 +38,6 @@
 | tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | associated miRNA in table 2 | | | | |
-| | | | | |
 | ... | | | | |
 
-4. Use step 1 to define each microRNA in step 3
+4. Use step 1 to filter out microRNA in step 3
