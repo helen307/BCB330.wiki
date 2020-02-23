@@ -7,7 +7,6 @@
   * User select tissues, return all microRNA under that tissue
   * User specify miRNAs, return all tissues in which miRNAs are expression
   * User select a set of tissues, return information of the expression of the user-specified miRNAs.
-  * (both normal and disease-related tissue should be considered)
 # Notes
 * Big picture
   * The miRNAs in each tissue that I found is _experimental_
