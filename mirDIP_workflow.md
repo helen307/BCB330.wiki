@@ -11,3 +11,4 @@
 * There are examples to run
 * It needs to be comma delimited STRING!
 * How to convert the result into tab delimited file that can be saved?
+  * `read.delim(sep="\t")`
