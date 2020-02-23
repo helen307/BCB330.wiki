@@ -1,5 +1,6 @@
-# Date
+# Time Management
 * 2020-02-23
+* Finish this part quickly, and consider how to filter
 # General workflow
 * Found ALL gene-gene interaction under specific tissues from IID;
 1. Find unique genes in all the genes in step 1; (DONE in IID step as well)
