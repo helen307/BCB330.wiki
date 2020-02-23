@@ -1,2 +1,5 @@
 # Date: 2020-02-22
 * GSE28954 is the only one that is fixed!
+* 2020-02-23: have done most of the planning. Do all the normal tissues ASAP to continue the testing afterwards.
+  * also, after finished the normal tissue expression tables, figure out the "a" (a proper way to store it!)
+* Before presentation 3/2, should be done before task 4 at least.
