@@ -29,7 +29,7 @@
 * [general info - mirDIP 4.1](https://github.com/helen307/BCB330/wiki/general_mirdip)
 * [gene-miRNA interaction workflow](https://github.com/helen307/BCB330/wiki/mirDIP_workflow)
 ## Project task: system
-* [TASK 1 - User: confidence level, Return: filtered] (https://github.com/helen307/BCB330/wiki/task1)
+* [TASK 1 - User: confidence level, Return: filtered](https://github.com/helen307/BCB330/wiki/task1)
 * [TASK 2 - User: set of tissues, Return: ALL miRNAs](https://github.com/helen307/BCB330/wiki/task2)
 * [TASK 3 - User: set of miRNAs, Return: ALL tissues](https://github.com/helen307/BCB330/wiki/task3)
 * [TASK 4 - User: set of tissues + set of miRNAs](https://github.com/helen307/BCB330/wiki/task4)
