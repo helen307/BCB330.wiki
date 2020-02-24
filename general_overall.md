@@ -60,7 +60,9 @@
 
 | tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| associated miRNA in table 2 | | | | |
+| miR 1 | 0 | 1 | ? | 0 |
+| miR 2 | 1 | ? | | |
+| miR 3 | | | | |
 | ... | | | | |
 
 4. Use step 1 to filter out microRNA in step 3
