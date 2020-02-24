@@ -19,21 +19,8 @@
 3. Every time the user select their threshold, and we generate a new pt 1 table for each of the sample they specify. Go through the mirDIP table one by one and filter them out.
 ## novel miR
 
-| tissue 1 | tissue 2 | tissue 3 | tissue 4 | ... |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| verified miRNA1  | verified miRNA10| | | |
-| verified miRNA2  | verified miRNA11| | | |
-| verified miRNA3  | verified miRNA12| | | |
-| ... | | | | |
-
 3. User specify **miRNAs**, return **all tissues** in which miRNAs are expression
   * **KEY IDEA**: should I keep track of another table that contains all the microRNAs and in another column, store all the tissues they are in. (o.w. will be a long search time?)
-
-| miRNA | tissues |
-| ------------- | ------------- |
-| verified miRNA1  | tissue 1, tissue 2, tissue 3|
-| verified miRNA2  | tissue 2, tissue 4|
-| ... | |
 
 4. User select a **set of tissues + set of miRNAs**, return **expression information**
   * **KEY IDEA**: this is a smaller set of the problem in both task 2 and 3.
