@@ -4,3 +4,4 @@
   * also, after finished the normal tissue expression tables, figure out the "a" (a proper way to store it!)
 * Before presentation 3/2, should be done before task 4 at least.
 * Try to plan the api part better, write a function to separate each tissue
+* 2020-02-24: done with the miRNA-tissue table from mirDIP
