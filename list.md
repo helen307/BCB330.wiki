@@ -7,7 +7,7 @@
 | brain |  | | | | | | |
 | heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ | quantile |
 | kidney | GSE28283 | GPL10850 | Agilent | 3 | 13616 | ✔ | quantile |
-| lung | GSE48414 | GPL16770 | Agilent | 9 | 48200 | ✔ | GS 90|
+| lung | GSE48414 | GPL16770 | Agilent | 9 | 48200 | BIASED(sd 2.48998) | GS 90|
 | mammary gland | GSE45666 | GPL14767| Agilent | 15 | 13616 | | No |
 | ovary | GSE48485 | GPL14943 | Agilent | 5 | 14192 | | Agilent Feature Extraction default normalized signal |
 | pancreas | GSE43796 | GPL15159 | Agilent | 5 | 48200 | | quantile |
