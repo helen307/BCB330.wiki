@@ -33,6 +33,6 @@
 * [TASK 2](https://github.com/helen307/BCB330/wiki/task2) - User: set of tissues, Return: ALL miRNAs
 * [TASK 3](https://github.com/helen307/BCB330/wiki/task3) - User: set of miRNAs, Return: ALL tissues
 * [TASK 4](https://github.com/helen307/BCB330/wiki/task4) - User: set of tissues + set of miRNAs
-## (Pathway analysis)
-* 2 miRNA and 2 target
+## Cluster
+* [Useful commands](https://github.com/helen307/BCB330/wiki/commands)
 * head of the pathway? Multiple pathways?
