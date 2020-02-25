@@ -2,7 +2,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | adipose tissue | | | | | | | |
 | adrenal gland | | | | | | | |
-| bone | GSE28423 | GPL8227 | Agilent | | | | quantile |
+| bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile |
 | bone marrow | GSE31376 | GPL8227 | Agilent | | | | quantile |
 | brain |  | | | | | | |
 | heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ | quantile |
