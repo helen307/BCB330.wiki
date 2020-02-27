@@ -39,4 +39,5 @@
 * [Useful commands](https://github.com/helen307/BCB330/wiki/commands)
 ## Progress report
 * [Report](https://github.com/helen307/BCB330/wiki/report)
+* [R database](https://github.com/helen307/BCB330/wiki/db)
 * head of the pathway? Multiple pathways?
