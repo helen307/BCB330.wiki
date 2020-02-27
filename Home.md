@@ -37,4 +37,6 @@
 * [TASK 4](https://github.com/helen307/BCB330/wiki/task4) - User: set of tissues + set of miRNAs
 ## Cluster
 * [Useful commands](https://github.com/helen307/BCB330/wiki/commands)
+## Progress report
+* [Report](https://github.com/helen307/BCB330/wiki/report)
 * head of the pathway? Multiple pathways?
