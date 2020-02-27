@@ -1,0 +1,1 @@
+* [simple db](https://datascienceplus.com/working-with-databases-in-r/)
