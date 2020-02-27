@@ -15,3 +15,4 @@
            arrange(desc(Total))%>%       
            filter(Country!='')%>% head(10)`
 * Include ggplot also possible
+* [CRUD APP](https://ipub.com/shiny-crud-app/)
