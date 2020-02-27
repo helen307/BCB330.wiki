@@ -14,13 +14,4 @@
            summarize(Total=n())%>%      
            arrange(desc(Total))%>%       
            filter(Country!='')%>% head(10)`
-* Include ggplot
-`demography%>%group_by(Country= occr_country)%>% #grouped by country
-           summarize(Total=n())%>%    # found the count for each country
-           arrange(desc(Total))%>%    # sorted them in descending order
-           filter(Country!='')%>%     # removed reports that does not have country information
-           head(10)%>%                   # took the top ten
-           mutate(Country = factor(Country,levels = Country[order(Total,decreasing =F)]))%>%
-        ggplot(aes(x=Country,y=Total))+geom_bar(stat='identity',color='skyblue',fill='#b35900')+
-           xlab("")+ggtitle('Top ten countries with highest number of adverse event reports')+
-           coord_flip()+ylab('Total number of reports')`
+* Include ggplot also possible
