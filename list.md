@@ -13,7 +13,7 @@
 | pancreas | GSE43796 | GPL15159 | Agilent | 5 | 48200 | ✔ | quantile |
 | placenta | GSE29100 | GPL9081 | Agilent | 6 | 9800 | ✔ | No |
 | prostate | GSE64318 | GPL8227 | Agilent | 28 | 11569 | sd: 5.204761, prolly bc EA/AA? | quantile(GS) |
-| salivary gland | GSE41268 | GPL10850 | Agilent | 3 | 13616 | | quantile |
+| salivary gland | GSE41268 | GPL10850 | Agilent | 3 | 13616 | ✔ | quantile |
 | skeletal muscle | | | | | | |
 | uterus | | | | | | | |
 # Absolutely no results for..
