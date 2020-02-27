@@ -8,7 +8,6 @@
 ## Challenges
 * [Challenges & potential solution](https://github.com/helen307/BCB330/wiki/challenges)
 ## Journal Club
-* DUE: 2020-03-02
 * [Journal Club](https://github.com/helen307/BCB330/wiki/journal_club)
 ## Normal tissues
 * [Normal Tissue List](https://github.com/helen307/BCB330/wiki/list)
