@@ -6,5 +6,6 @@
 * Try to plan the api part better, write a function to separate each tissue
 * 2020-02-24: done with the miRNA-tissue table from mirDIP
 * next step:
-  * find unique ones
-  * filter by table 1
+  * find unique ones - DONE
+  * filter by table 1 - DONE
+* mirDIP is down, tried the original api, doesn't work
