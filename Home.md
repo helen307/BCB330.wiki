@@ -42,7 +42,7 @@
 * [Presentation](https://github.com/helen307/BCB330/wiki/presentation)
 ## RNA-seq data
 * [Processing workflow](https://github.com/helen307/BCB330/wiki/rnaseq_workflow)
-* [List](https://github.com/helen307/BCB330/wiki/list)
+* [miRNA-seq List](https://github.com/helen307/BCB330/wiki/list_rnaseq)
 ## Integrate my system with GDEX
 * [GDEX](https://github.com/helen307/BCB330/wiki/gdex)
 ## Compare tissue coverage for miR and their targets
