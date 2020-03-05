@@ -1,1 +1,5 @@
-* I could directly include supplementary table from the liver paper.
+1. I do not need to process these data.
+2. Looking at the microRNA names, I am not sure if I need to consider the other fields because they are all novel names
+3. Do I need to find other data other than the ones that Igor gave me?
+4. I can not find GDEX, only found GTEX?
+5. send all the tissue specific files to Mark to make the final database
