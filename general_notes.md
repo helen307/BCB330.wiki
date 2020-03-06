@@ -9,3 +9,4 @@
   * find unique ones - DONE
   * filter by table 1 - DONE
 * mirDIP is down, tried the original api, doesn't work
+* 2020-03-05: included all the data Igor sent to me, will process the novel data from the datasets I processed previously. And also plan for tomorrow: figure out how to integrate with [GTEX](https://gtexportal.org/home/).
