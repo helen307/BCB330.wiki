@@ -1,8 +1,8 @@
 | TISSUE | SERIES | PLATFORM | METHOD | NORMAL SAMPLES | # hsa miR | fixed? | normalized?|
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| adipose tissue | | | | | | | |
-| adrenal gland | | | | | | | |
-| bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| adipose tissue | | | | | | | | |
+| adrenal gland | | | | | | | | |
+| bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile | no novel |
 | bone marrow | GSE31376 | GPL8227 | Agilent | 13 | 11569 | BIASED | quantile |
 | brain |  | | | | | | |
 | heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ | quantile |
