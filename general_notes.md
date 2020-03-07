@@ -10,3 +10,4 @@
   * filter by table 1 - DONE
 * mirDIP is down, tried the original api, doesn't work
 * 2020-03-05: included all the data Igor sent to me, will process the novel data from the datasets I processed previously. And also plan for tomorrow: figure out how to integrate with [GTEX](https://gtexportal.org/home/).
+* 2020-03-06: clean and mapped identifier of GTEX. I find that I need to keep track of the genes of the target miR when retrieving these, so that I could know the targeted genes, and find their coverage in gtex file. I will do this tomorrow and try to analyze for existing data. Then find more normal data on gtex to verify my findings. In the end find disease data and compare.
