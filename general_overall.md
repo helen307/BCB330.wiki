@@ -56,4 +56,5 @@
 | ... | | | | |
 
 4. Use step 1 to filter out microRNA in step 3
-5. Integrate my miR system with 
+5. Integrate my miR system with GTEX: compare: # tissues each gene is expressed in gtex and inspect its microRNAs and see their expressivity in my system.
+* what would be the threshold for GTEX's data to be considered as expressed?
