@@ -56,3 +56,4 @@
 | ... | | | | |
 
 4. Use step 1 to filter out microRNA in step 3
+5. Integrate my miR system with 
