@@ -1,13 +1,13 @@
 | TISSUE | SERIES | METHOD | DISEASE SAMPLES | # hsa miR |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| adenocarcinoma | GSE48414 | Agilent | 11 | 55682 |
-| squamous cell carcinoma |  | | | |
+| adenocarcinoma | ✔ | | | |
+| squamous cell carcinoma | ✔ | | | |
 | glioblastoma multiforme |  | | | |
 | melanoma |  | | | |
 | pancreatic cancer |  | | | |
 | colon carcinoma|  | | | |
 | colorectal cancer|  | | | |
-| liver cancer |  | | | |
+| liver cancer | ✔ | | | |
 | stomach carcinoma|  | | | |
 | multiple myeloma |  | | | |
 | chronic lymphocytic leukemia|  | | | |
