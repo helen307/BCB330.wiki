@@ -5,8 +5,6 @@
 * [General Workflow - Overall](https://github.com/helen307/BCB330/wiki/general_overall)
 * [General Workflow - miR tissue specificity](https://github.com/helen307/BCB330/wiki/general)
 * [General notes - fix & update](https://github.com/helen307/BCB330/wiki/general_notes)
-## Challenges
-* [Challenges & potential solution](https://github.com/helen307/BCB330/wiki/challenges)
 ## Journal Club
 * [Journal Club](https://github.com/helen307/BCB330/wiki/journal_club)
 ## Normal tissues
@@ -46,5 +44,3 @@
 ## Integrate my system with GDEX
 * [GDEX](https://github.com/helen307/BCB330/wiki/gdex)
 ## Compare tissue coverage for miR and their targets
-
-* head of the pathway? Multiple pathways?
