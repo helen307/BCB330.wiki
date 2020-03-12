@@ -44,3 +44,4 @@
 ## Integrate my system with GDEX
 * [GDEX](https://github.com/helen307/BCB330/wiki/gdex)
 ## Compare tissue coverage for miR and their targets
+* [Notes](https://github.com/helen307/BCB330/wiki/compare)
