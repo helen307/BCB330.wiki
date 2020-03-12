@@ -4,11 +4,11 @@
 | adrenal gland ✖ | GSE105967/GSE105337 | | miRNA-seq | | | | |
 | bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile | no novel |
 | bone marrow | GSE31376 | GPL8227 | Agilent | 13 | 11569 | BIASED | quantile |
-| brain | GSE68189 | | miRNA-seq | | | | |
+| brain ✔ | GSE68189 | | miRNA-seq | | | | |
 | heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ | quantile |
 | kidney | GSE28283 | GPL10850 | Agilent | 3 | 13616 | ✔ | quantile |
 | lung | GSE48414 | GPL16770 | Agilent | 9 | 48200 | BIASED(sd 2.48998) | GS 90|
-| lung | gse83527 | | miRNA-seq | | | | |
+| lung ✔ | gse83527 | | miRNA-seq | | | | |
 | mammary gland | GSE45666 | GPL14767| Agilent | 15 | 13616 | BIASED(sd 4.335634) | No, quantile by me |
 | ovary | GSE48485 | GPL14943 | Agilent | 5 | 14192 | ✔ | Agilent Feature Extraction default normalized signal |
 | pancreas | GSE43796 | GPL15159 | Agilent | 5 | 48200 | ✔ | quantile |
