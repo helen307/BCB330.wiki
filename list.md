@@ -17,7 +17,7 @@
 | prostate ✖ | GSE88094/GSE88227 | | miRNA-seq | | | | |
 | salivary gland | GSE41268 | GPL10850 | Agilent | 3 | 13616 | ✔ | quantile |
 | skeletal muscle | GSE68224 | | Agilent | | | |
-| testes | GSE59267 | | Hiseq | | | |
+| testes ✔ | GSE59267 | | Hiseq | | | |
 # Absolutely no results for..
 | TISSUE | SERIES |
 | ------------- | ------------- |
@@ -26,5 +26,4 @@
 | pituitary gland |  |
 | small intestine |  |
 | spleen |  |
-
 | uterus |  |
