@@ -1,6 +1,6 @@
 | TISSUE | SERIES | PLATFORM | METHOD | NORMAL SAMPLES | # hsa miR | fixed? | normalized?|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| adipose tissue ✖ | GSE64563 | | miRNA-seq | | | | |
+| adipose tissue ✔ | GSE45159 | | Hi-seq | | | | |
 | adrenal gland ✖ | GSE105967/GSE105337 | | miRNA-seq | | | | |
 | bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile | no novel |
 | bone marrow | GSE31376 | GPL8227 | Agilent | 13 | 11569 | BIASED | quantile |
