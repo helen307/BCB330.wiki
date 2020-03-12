@@ -4,7 +4,7 @@
 | adrenal gland | GSE105967/GSE105337 | miRNA-seq | | | | | |
 | bone | GSE28423 | GPL8227 | Agilent | 4 | 11569 | ✔ | quantile | no novel |
 | bone marrow | GSE31376 | GPL8227 | Agilent | 13 | 11569 | BIASED | quantile |
-| brain | GSE69189 | | miRNA-seq | | | | |
+| brain | GSE68189 | | miRNA-seq | | | | |
 | heart | GSE28954 | GPL10850 | Agilent | 7 | 13616 | ✔ | quantile |
 | kidney | GSE28283 | GPL10850 | Agilent | 3 | 13616 | ✔ | quantile |
 | lung | GSE48414 | GPL16770 | Agilent | 9 | 48200 | BIASED(sd 2.48998) | GS 90|
