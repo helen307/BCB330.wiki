@@ -11,7 +11,6 @@
 * Get .fastq file in pwd
 # Process data
 * [quality report](https://www.jianshu.com/p/3fa77c52e507)
-  * `fastqc -o ./tmp.result/fastQC/ -t 6 ./tmp.data/fastq/H1EScell-dnase-2014-GSE56869_20151208_SRR1248176_1.fq` 
   * `nohup /home/helen307/FastQC/fastqc -o /home/helen307/result -t 6 ./SRR649944_1.fastq &`
   * Run `tail -f nohup.out` on another terminal to check if the report has finished running
 * [quality - graphics explained](https://zhuanlan.zhihu.com/p/20731723)
