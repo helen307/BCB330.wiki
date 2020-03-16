@@ -3,7 +3,11 @@
 * Download data (extremely large files)
 * One option is to use [wget](https://www.jianshu.com/p/f37a9a87d463)
 * Prefer using [prefetch](http://www.metagenomics.wiki/tools/short-read/ncbi-sra-file-format) and convert sra file to fastq
-* remember to check if they are [pair-ends or single-end](https://www.jianshu.com/p/3fa77c52e507) by this command: `fastq-dump -X 1 --split-spot -Z SRR5489805.sra | wc -l`. Pair returns 8 and single returns 4, separate files accordingly, if 8: `--split-3` does not work, try `--split-files`, if 4: `fastq-dump  SRR5489805.sra `
+* remember to check if they are [pair-ends or single-end](https://www.jianshu.com/p/3fa77c52e507): `fastq-dump -X 1 --split-spot -Z SRR5489805.sra | wc -l`. 
+  * Pair returns 8 and single returns 4
+  * Separate files accordingly: 
+     * If 8: `--split-3` does not work, try `--split-files`
+     * If 4: `fastq-dump  SRR5489805.sra`
 # Process data
 * [quality report](https://www.jianshu.com/p/3fa77c52e507)
   * `fastqc -o ./tmp.result/fastQC/ -t 6 ./tmp.data/fastq/H1EScell-dnase-2014-GSE56869_20151208_SRR1248176_1.fq` 
