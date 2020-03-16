@@ -1,4 +1,3 @@
-# Download data
-* download sratoolkit 9.6.3 Mac
-* change $PATH
-* use prefetch to get .fastq.gz file
+# Download data - wget
+* https://www.jianshu.com/p/f37a9a87d463
+# Process data
