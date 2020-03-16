@@ -11,6 +11,7 @@
 * Get .fastq file in pwd
 # Process data
 * [quality report](https://www.jianshu.com/p/3fa77c52e507)
+  * Actually no need to use `nohup` it only allow to run even if I disconnect from cluster
   * `nohup /home/helen307/FastQC/fastqc -o /home/helen307/result -t 6 ./SRR649944_1.fastq &`
   * Run `tail -f nohup.out` on another terminal to check if the report has finished running
 * [quality - graphics explained](https://zhuanlan.zhihu.com/p/20731723)
