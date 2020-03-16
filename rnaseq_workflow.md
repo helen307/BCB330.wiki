@@ -8,6 +8,7 @@
   * Separate files accordingly: 
      * If 8: `--split-3` does not work, try `--split-files`
      * If 4: `fastq-dump  SRR5489805.sra`
+* Get .fastq file in pwd
 # Process data
 * [quality report](https://www.jianshu.com/p/3fa77c52e507)
   * `fastqc -o ./tmp.result/fastQC/ -t 6 ./tmp.data/fastq/H1EScell-dnase-2014-GSE56869_20151208_SRR1248176_1.fq` 
