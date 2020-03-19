@@ -57,4 +57,16 @@
 * Requirement: all lines stay at x=0.
 * If it doesn't meet the requirement, cut them
 ## mirDeep2
-* 
+* [mirDeep2 official tutorial](https://drmirdeep.github.io/mirdeep2_tutorial.html)
+* `mapper.pl example_small_rna_file.fastq -e -h -i -j -k TGGAATTC -l 18 -m -p refdb.fa -s reads_collapsed.fa -t reads_vs_refdb.arf -v -o 4`
+  * `-e`: input file is in fastq, `-c`: input file in fasta, `-h`: if not in fast, converts to fasta for you
+  * `-i`: convert RNA -> DNA
+  * `-j`: remove sequences that contain characters other than ACGTN
+  * `-k`: adapter clipping (only the first 6 will be used to search for exact match in sequencing reads)
+  * `-m`: collapse the reads to remove redundancy, and decrease file size
+    * A sequencing read appear 10 times in raw file will only occur once in the collapsed file and have a _x10 in its identifier.
+  * `-p`: the reads will be mapped to given reference genome
+  * `-s`: preprocessed read file name which is output by the mapper module
+  * `-t`: filename of the read mappings to the reference database (`refdb.fa` in miRDeep2's arf format)
+* `convert_bowtie_output.pl reads_vs_refdb.bwt > reads_vs_refdb.arf`
+  * A mapping file in arf format can be obtained from a standard bowtie 1 output file
