@@ -62,9 +62,9 @@ Platform: Agilent
 
 GEO series: GES28423
 
-# Novel miR: 0
+Number of novel miR: 0
 
-# Known miR: 3224
+Number of known miR: 3224
 
 Novel miR file: /
 
