@@ -57,3 +57,15 @@ My complete workflow
 ## `gtex.Rmd`
 ## `code` folder
 * All processed dataset: contains normal and diseased from GEO + literature
+# Clean expressivity data
+Platform: Agilent
+
+GEO series: GES28423
+
+# Novel miR: 0
+
+# Known miR: 3224
+
+Novel miR file: /
+
+Known miR file: final_known_no_ast_GSE28423.csv
