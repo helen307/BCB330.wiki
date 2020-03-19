@@ -24,6 +24,7 @@
   * Locally, run `multiqc *fastqc.zip`
   * A html file is created: `multiqc_report.html`
   * `open -a "Google Chrome" multiqc_report.html`
+  * [The summarized report](file:///Users/helending/Downloads/multiqc_report.html)
 * Cut and trim by [cutadapt]
   * Not necessary for miRNA-seq
 * After trimming and cutting, do the quality report again to see if it is satisfied
