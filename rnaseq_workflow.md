@@ -16,7 +16,7 @@
   * `nohup /home/helen307/FastQC/fastqc -o /home/helen307/result -t 6 ./SRR649944_1.fastq &`
   * Run `tail -f nohup.out` on another terminal to check if the report has finished running
 * [quality - graphics explained](https://zhuanlan.zhihu.com/p/20731723)
-* On local, download from remote the html file with this command: `scp helen307@ijcluster.uhnres.utoronto.ca:result/SRR649944_1_fastqc.html /Users/helending/Downloads `
+* On **local**, download from remote the html file with this command: `scp helen307@ijcluster.uhnres.utoronto.ca:result/SRR649944_1_fastqc.html /Users/helending/Downloads `
 * Cut and trim by [cutadapt]
 * After trimming and cutting, do the quality report again to see if it is satisfied
 # Analyzing FastQC report
