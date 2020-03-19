@@ -75,3 +75,4 @@
   * `-t`: filename of the read mappings to the reference database (`refdb.fa` in miRDeep2's arf format)
 * `convert_bowtie_output.pl reads_vs_refdb.bwt > reads_vs_refdb.arf`
   * A mapping file in arf format can be obtained from a standard bowtie 1 output file
+* https://www.cnblogs.com/ZHshuang463508120/p/3593679.html
