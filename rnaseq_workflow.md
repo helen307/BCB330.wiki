@@ -1,8 +1,7 @@
 # Download data
 * Log into cluster `ssh helen307@ijcluster.uhnres.utoronto.ca`
-* Download data (extremely large files)
 * One option is to use [wget](https://www.jianshu.com/p/f37a9a87d463)
-* Prefer using [prefetch](http://www.metagenomics.wiki/tools/short-read/ncbi-sra-file-format) and convert sra file to fastq
+* The other option (Preferred) is [prefetch](http://www.metagenomics.wiki/tools/short-read/ncbi-sra-file-format) and convert sra file to fastq
 * Check if they are [pair-ends or single-end](https://www.jianshu.com/p/3fa77c52e507): `fastq-dump -X 1 --split-spot -Z SRR5489805.sra | wc -l`. 
   * Pair returns 8 and single returns 4
   * Separate files accordingly: 
