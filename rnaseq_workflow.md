@@ -3,6 +3,8 @@
 * One option is to use [wget](https://www.jianshu.com/p/f37a9a87d463)
 * The other option (Preferred) is [prefetch](http://www.metagenomics.wiki/tools/short-read/ncbi-sra-file-format) and convert sra file to fastq
 * Check if they are [pair-ends or single-end](https://www.jianshu.com/p/3fa77c52e507): `fastq-dump -X 1 --split-spot -Z SRR5489805.sra | wc -l`. 
+  * cannot find command - Fastq-dump? `export PATH=/home/helen307/sratoolkit.2.10.4-centos_linux64/bin/:$PATH
+`
   * Pair returns 8 and single returns 4
   * Separate files accordingly: 
      * If 8: `--split-3` does not work, try `--split-files`
