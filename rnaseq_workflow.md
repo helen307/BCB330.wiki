@@ -58,6 +58,9 @@
 * If it doesn't meet the requirement, cut them
 ## mirDeep2
 * [mirDeep2 official tutorial](https://drmirdeep.github.io/mirdeep2_tutorial.html)
+* Check how many sequences contain the adaptor sequence
+  * `grep -c TGGAATTC example_samll_rna_file.fastq` Assume TGGAATTC is the adaptor sequence
+  * How to know the adaptor sequence if it is not indicated? - FastQC report (not the multiQC)
 * `mapper.pl example_small_rna_file.fastq -e -h -i -j -k TGGAATTC -l 18 -m -p refdb.fa -s reads_collapsed.fa -t reads_vs_refdb.arf -v -o 4`
   * `-e`: input file is in fastq, `-c`: input file in fasta, `-h`: if not in fast, converts to fasta for you
   * `-i`: convert RNA -> DNA
