@@ -18,6 +18,7 @@
 * [quality - graphics explained](https://zhuanlan.zhihu.com/p/20731723)
 * On **local**, download from remote the html file with this command: `scp helen307@ijcluster.uhnres.utoronto.ca:result/SRR649944_1_fastqc.html /Users/helending/Downloads `
 * Cut and trim by [cutadapt]
+  * Not necessary for miRNA-seq
 * After trimming and cutting, do the quality report again to see if it is satisfied
 # Analyzing FastQC report
 ## Basic Satistics
