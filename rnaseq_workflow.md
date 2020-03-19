@@ -24,33 +24,37 @@
   * Locally, run `multiqc *fastqc.zip`
   * A html file is created: `multiqc_report.html`
   * `open -a "Google Chrome" multiqc_report.html`
-* Cut and trim by [cutadapt]
-  * Not necessary for miRNA-seq
+* [mirDeep2](https://drmirdeep.github.io/mirdeep2_tutorial.html) to trim and map
+
 * After trimming and cutting, do the quality report again to see if it is satisfied
-# Analyzing FastQC report
-## Basic Satistics
-## Per base sequence quality
+
+# Notes
+## Analyzing FastQC report
+### Basic Satistics
+### Per base sequence quality
 * x-axis: 1-30 position
 * y-axis: quality score - Q = -10*log10（error P）which means that 20 represents 1% error rate, 30 represents 0.1% error rate
 * Each box-plot represents all sequencing on that position. Top bar: 90%, bottom bar: 10%, middle: 50%, top box: 75%, bottom box: 25%
 * Blue line: average on each position
 * Requirement: 10% > 20 , which means Q20 filtration. 20 and below is shown in red.
-## Per sequence quality scores
+### Per sequence quality scores
 * x-axis: Q value
 * y-axis: reads of each Q value
 * Requirement: peak at around 40
-## Per base sequence content
+### Per base sequence content
 * It determines what to chop off
-## Per sequence GC content
+### Per sequence GC content
 * Blue line: distribution from experience
 * Red line: real value
 * Requirement: if the two lines are close
-## Per base N content
-## Sequence Length Distribution
+### Per base N content
+### Sequence Length Distribution
 * Requirement: if the sequence length are very different, it means the data is not reliable
-## Sequence Duplication Levels
-## Overrepresented sequences
-## Adapter Content
+### Sequence Duplication Levels
+### Overrepresented sequences
+### Adapter Content
 * Shows the adapter on the two ends of the sequence
 * Requirement: all lines stay at x=0.
 * If it doesn't meet the requirement, cut them
+## mirDeep2
+* 
