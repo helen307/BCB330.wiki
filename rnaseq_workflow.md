@@ -61,6 +61,8 @@
 * Check how many sequences contain the adaptor sequence
   * `grep -c TGGAATTC example_samll_rna_file.fastq` Assume TGGAATTC is the adaptor sequence
   * How to know the adaptor sequence if it is not indicated? - FastQC report (not the multiQC)
+  * What is considered good data? - if > 70% contain the adaptor sequence.
+  * What is considered bad data? - if < 10%
 * `mapper.pl example_small_rna_file.fastq -e -h -i -j -k TGGAATTC -l 18 -m -p refdb.fa -s reads_collapsed.fa -t reads_vs_refdb.arf -v -o 4`
   * `-e`: input file is in fastq, `-c`: input file in fasta, `-h`: if not in fast, converts to fasta for you
   * `-i`: convert RNA -> DNA
