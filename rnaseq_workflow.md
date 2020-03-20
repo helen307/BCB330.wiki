@@ -30,7 +30,8 @@
   * Igor suggested Kallisto to create quartile cutoffs for raw data. And if the data is processed, use quartile cutoffs directly.
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
   * Download instruction included in the tutorial
-  * Downloaded [cDNA fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
+  * Downloaded [**cDNA** fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
+    * Must be cDNA because: cDNA sequences for Ensembl or ab initio predicted genes
   * Build index by: `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
   * 
 
