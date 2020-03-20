@@ -35,14 +35,21 @@
   * Download instruction included in the tutorial
   * Downloaded [**cDNA** fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
     * Recommended to use cDNA data [by official website](https://pachterlab.github.io/kallisto/faq)
-  * **STEP #1: set up index**
-    * -I: represents index, followed by index name, do not need to repeat this step if the species is consistent in following analysis.
-    * `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
-  * **STEP #2: Identification and quantification of transcripts**
-    * If double (8): `kallisto quant -i ./Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads -b 100 ~/Downloads/SRR3703106_1.fastq ~/Downloads/SRR3703106_2.fastq`
-    * If single (4): `kallisto quant -i ~/Downloads/Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads --single -l 200 -s 30 ~/Downloads/SRR3703106.fastq` 
-      * `-l 200 -s 30` are typical value suggested by [Biostar](https://www.biostars.org/p/252823/)
-    * ![](images/kallisto_quant.png)
+  * **Round #1**
+    * **STEP #1**: Align to miRBase v22.1 with the following parameters: 
+      * No mismatches in a seed read length of 30 bp, 
+      * No alignment to forward/reverse-complement reference strand
+      * Reporting only the best hits found in a strata of reads. 
+    * **STEP #2**: (only for aligned reads)
+      * Deduplication of aligned reads based on UMIs was performed to correctly assign #reads for each mature microRNA in miRBase v22.1, providing read counts. 
+  * **Round #2**: (only for unaligned reads)
+    * **STEP #1**: align to vGRCh38 with the same parameters except 
+      * Allowing one mismatch instead of zero
+      * No alignment to forward/reverse-complement reference strand
+      * Reporting only the best hits found in a strata of reads. 
+      * Annotation was performed only for those regions in the aligned file which fell between the chromosomal  coordinates of human mature microRNAs from miRBase v22.1. 
+    * **STEP #2**: Counts were generated based on reads mapping onto the genome coordinates. 
+      * Each microRNA from miRBase v22.1 was assigned a combined total count of mature microRNA reads as well as genome based mature microRNA region reads mapping to 2656 mature microRNAs.
 * After trimming and cutting, do the quality report again to see if it is satisfied
 
 # Notes
@@ -101,5 +108,14 @@
   * `CXXABI_1.3.9`
   * `GLIBCXX_3.4.21`
   * can see that these are not in the library by: `strings /usr/lib64/libstdc++.so.6 | grep GLIBC`
+## Kallisto
+* **STEP #1: set up index**
+    * -I: represents index, followed by index name, do not need to repeat this step if the species is consistent in following analysis.
+    * `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
+  * **STEP #2: Identification and quantification of transcripts**
+    * If double (8): `kallisto quant -i ./Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads -b 100 ~/Downloads/SRR3703106_1.fastq ~/Downloads/SRR3703106_2.fastq`
+    * If single (4): `kallisto quant -i ~/Downloads/Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads --single -l 200 -s 30 ~/Downloads/SRR3703106.fastq` 
+      * `-l 200 -s 30` are typical value suggested by [Biostar](https://www.biostars.org/p/252823/)
+    * ![](images/kallisto_quant.png)
 ## Others
 * Remove the whole directory on linux: `rm -r dirname`
