@@ -29,6 +29,7 @@
   * It needs adapter sequence as input
   * Igor suggested Kallisto to create quartile cutoffs for raw data. And if the data is processed, use quartile cutoffs directly.
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
+  * "Analyze miRNAs separately because pseudoalignment requires reducing k-mer size in the Target-DeBruijn Graph (TDBG) to miRNA sequence lengths (ranging from 16–22) which can increase path ambiguities" [source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5553089/)
   * Download instruction included in the tutorial
   * Downloaded [**cDNA** fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
     * Recommended to use cDNA data [by official website](https://pachterlab.github.io/kallisto/faq)
