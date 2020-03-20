@@ -26,6 +26,12 @@
   * A html file is created: `multiqc_report.html`
   * `open -a "Google Chrome" multiqc_report.html`
 * [mirDeep2](https://drmirdeep.github.io/mirdeep2_tutorial.html) to trim and map
+  * It needs adapter sequence as input
+* Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
+  * Download instruction included in the tutorial
+  * Downloaded [cDNA fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
+  * Build index by: `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
+  * 
 
 * After trimming and cutting, do the quality report again to see if it is satisfied
 
