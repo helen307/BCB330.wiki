@@ -84,3 +84,4 @@
   * `GLIBCXX_3.4.22`
   * `CXXABI_1.3.9`
   * `GLIBCXX_3.4.21`
+  * can see that these are not in the library by: `strings /usr/lib64/libstdc++.so.6 | grep GLIBC`
