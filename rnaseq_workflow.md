@@ -77,3 +77,10 @@
 * `convert_bowtie_output.pl reads_vs_refdb.bwt > reads_vs_refdb.arf`
   * A mapping file in arf format can be obtained from a standard bowtie 1 output file
 * https://www.cnblogs.com/ZHshuang463508120/p/3593679.html
+* gcc library problem
+  * issue: `bowtie-build: /lib64/libstdc++.so.6: version `GLIBCXX_3.4.20' not found (required by bowtie-build)`
+  * `GLIBCXX_3.4.20`
+  * `CXXABI_1.3.8`
+  * `GLIBCXX_3.4.22`
+  * `CXXABI_1.3.9`
+  * `GLIBCXX_3.4.21`
