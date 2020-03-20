@@ -31,7 +31,7 @@
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
   * "Analyze miRNAs separately because pseudoalignment requires reducing k-mer size in the Target-DeBruijn Graph (TDBG) to miRNA sequence lengths (ranging from 16–22) which can increase path ambiguities" [source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5553089/)
     * How to change k-mer? - During indexing, use flag `-k`
-    * Optimal k-mer size? - 21[, don't forget to cite]https://github.com/BgeeDB/bgee_pipeline/issues/8
+    * Optimal k-mer size? - 21[, don't forget to cite](https://github.com/BgeeDB/bgee_pipeline/issues/8)
   * Download instruction included in the tutorial
   * Downloaded [**cDNA** fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
     * Recommended to use cDNA data [by official website](https://pachterlab.github.io/kallisto/faq)
