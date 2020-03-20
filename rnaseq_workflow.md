@@ -31,7 +31,7 @@
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
   * Download instruction included in the tutorial
   * Downloaded [**cDNA** fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
-    * Must be cDNA because: cDNA sequences for Ensembl or ab initio predicted genes
+    * Recommended to use cDNA data [by official website](https://pachterlab.github.io/kallisto/faq)
   * **STEP #1: set up index**
     * -I: represents index, followed by index name, do not need to repeat this step if the species is consistent in following analysis.
     * `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
