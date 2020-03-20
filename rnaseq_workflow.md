@@ -27,6 +27,7 @@
   * `open -a "Google Chrome" multiqc_report.html`
 * [mirDeep2](https://drmirdeep.github.io/mirdeep2_tutorial.html) to trim and map
   * It needs adapter sequence as input
+  * Igor suggested Kallisto to create quartile cutoffs for raw data. And if the data is processed, use quartile cutoffs directly.
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
   * Download instruction included in the tutorial
   * Downloaded [cDNA fasta](https://grch37.ensembl.org/Homo_sapiens/Info/Index)
