@@ -5,6 +5,7 @@
 * Check if they are [pair-ends or single-end](https://www.jianshu.com/p/3fa77c52e507): `fastq-dump -X 1 --split-spot -Z SRR5489805.sra | wc -l`. 
   * cannot find command - Fastq-dump? `export PATH=/home/helen307/sratoolkit.2.10.4-centos_linux64/bin/:$PATH
 `
+  * restore path `PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/bin:/usr/games"`
   * Pair returns 8 and single returns 4
   * Separate files accordingly: 
      * If 8: `--split-3` does not work, try `--split-files`
