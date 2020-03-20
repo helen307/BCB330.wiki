@@ -42,6 +42,7 @@
     * If double (8): `kallisto quant -i ./Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads -b 100 ~/Downloads/SRR3703106_1.fastq ~/Downloads/SRR3703106_2.fastq`
     * If single (4): `kallisto quant -i ~/Downloads/Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads --single -l 200 -s 30 ~/Downloads/SRR3703106.fastq` 
       * `-l 200 -s 30` are typical value suggested by [Biostar](https://www.biostars.org/p/252823/)
+    * ![](images/kallisto_quant.png)
 * After trimming and cutting, do the quality report again to see if it is satisfied
 
 # Notes
