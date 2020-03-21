@@ -3,7 +3,7 @@
 | adenocarcinoma | publication | ✔ | | |
 | squamous cell carcinoma | publication | ✔ | | |
 | melanoma ✔| GSE89438 | ✔ | | |
-| pancreatic cancer | GSE119014 | ✔ | | |
+| pancreatic cancer ✔| GSE119014 | ✔ | | |
 | liver cancer | publication | ✔ | | |
 | multiple myeloma | GSE94564 | RAW | | |
 | lymphoma| GSE92616 | RAW | | |
