@@ -21,26 +21,20 @@
 ## Disease Tissues
 * [Disease Tissue List](https://github.com/helen307/BCB330/wiki/list_disease)
 * [GSE119268_workflow - adenocarcinoma](https://github.com/helen307/BCB330/wiki/GSE119268)
+## RNA-seq data
+* [Processing workflow](https://github.com/helen307/BCB330/wiki/rnaseq_workflow)
+* [miRNA-seq List](https://github.com/helen307/BCB330/wiki/list_rnaseq)
 ## IID
 * [general info - IID](https://github.com/helen307/BCB330/wiki/general_iid)
 * [gene-gene interaction workflow](https://github.com/helen307/BCB330/wiki/iid_workflow)
 ## mirDIP
 * [general info - mirDIP 4.1](https://github.com/helen307/BCB330/wiki/general_mirdip)
 * [gene-miRNA interaction workflow](https://github.com/helen307/BCB330/wiki/mirDIP_workflow)
-## Project task: system
-* [TASK 1](https://github.com/helen307/BCB330/wiki/task1) - User: confidence level, Return: filtered
-* [TASK 2](https://github.com/helen307/BCB330/wiki/task2) - User: set of tissues, Return: ALL miRNAs
-* [TASK 3](https://github.com/helen307/BCB330/wiki/task3) - User: set of miRNAs, Return: ALL tissues
-* [TASK 4](https://github.com/helen307/BCB330/wiki/task4) - User: set of tissues + set of miRNAs
-## Cluster
-* [Useful commands](https://github.com/helen307/BCB330/wiki/commands)
-## Progress report
-* [Report](https://github.com/helen307/BCB330/wiki/report)
-* [R database](https://github.com/helen307/BCB330/wiki/db)
-* [Presentation](https://github.com/helen307/BCB330/wiki/presentation)
-## RNA-seq data
-* [Processing workflow](https://github.com/helen307/BCB330/wiki/rnaseq_workflow)
-* [miRNA-seq List](https://github.com/helen307/BCB330/wiki/list_rnaseq)
+## Project task: system - DONE
+* TASK 1 - User: confidence level, Return: filtered
+* TASK 2 - User: set of tissues, Return: ALL miRNAs
+* TASK 3 - User: set of miRNAs, Return: ALL tissues
+* TASK 4 - User: set of tissues + set of miRNAs
 ## Integrate my system with GDEX
 * [GDEX](https://github.com/helen307/BCB330/wiki/gdex)
 ## Compare tissue coverage for miR and their targets
