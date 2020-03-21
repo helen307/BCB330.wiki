@@ -1,9 +1,29 @@
 # Summary
 ## Agilent
-| TISSUE | SERIES | METHOD |
-| | |
-| | |
-| | |
+
+| TISSUE | SERIES | PROCESSING |
+| ------------- | ------------- | ------------- |
+| bone | GSE28423 | |
+| bone marrow| GSE31376 | |
+| heart | GSE28954 | |
+| kidney | GSE28283| |
+| lung | GSE48414 | |
+| mammary gland | GSE45666 | |
+| ovary | GSE48485 | |
+| pancreas | GSE43796 | |
+| placenta | GSE29100 | |
+| prostate | GSE64318 | |
+| salivary gland | GSE41268 | |
+| skeletal muscle | GSE68224 | ? |
+
+## miR-seq
+
+| TISSUE | SERIES | PROCESSING |
+| ------------- | ------------- | ------------- |
+| adrenal gland | GSE105967/GSE105337 | |
+| brain | GSE68189 | |
+| testes | GSE59267 | |
+
 # Selection ...
 | TISSUE | SERIES | PLATFORM | METHOD | NORMAL SAMPLES | # hsa miR | fixed? | normalized?|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
