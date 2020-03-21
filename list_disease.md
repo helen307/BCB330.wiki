@@ -7,7 +7,7 @@
 | liver cancer | publication | ✔ | | |
 | multiple myeloma | GSE94564 | RAW | | |
 | lymphoma| GSE92616 | RAW | | |
-| Alzheimer's disease | GSE48552 | ✔ | | |
+| Alzheimer's disease ✔ | GSE48552 | ✔ | | |
 | asthma | GSE85215 | RAW | | |
 
 # Absolutely no results for..
