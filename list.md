@@ -1,3 +1,10 @@
+# Summary
+## Agilent
+| TISSUE | SERIES | METHOD |
+| | |
+| | |
+| | |
+# Selection ...
 | TISSUE | SERIES | PLATFORM | METHOD | NORMAL SAMPLES | # hsa miR | fixed? | normalized?|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | adipose tissue ✔ | GSE45159 | | Hi-seq | | | | |
