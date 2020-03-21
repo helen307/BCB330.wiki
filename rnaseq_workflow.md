@@ -112,7 +112,7 @@
 * **STEP #1: set up index**
     * -I: represents index, followed by index name, do not need to repeat this step if the species is consistent in following analysis.
     * `kallisto index ~/Downloads/Homo_sapiens.GRCh37.cdna.all.fa.gz -i Homo_sapiens.GRCh37.cdna.all.index`
-  * **STEP #2: Identification and quantification of transcripts**
+* **STEP #2: Identification and quantification of transcripts**
     * If double (8): `kallisto quant -i ./Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads -b 100 ~/Downloads/SRR3703106_1.fastq ~/Downloads/SRR3703106_2.fastq`
     * If single (4): `kallisto quant -i ~/Downloads/Homo_sapiens.GRCh37.cdna.all.index -o ~/Downloads --single -l 200 -s 30 ~/Downloads/SRR3703106.fastq` 
       * `-l 200 -s 30` are typical value suggested by [Biostar](https://www.biostars.org/p/252823/)
