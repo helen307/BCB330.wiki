@@ -1,7 +1,7 @@
 | TISSUE | SERIES | METHOD | DISEASE SAMPLES | # hsa miR |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| adenocarcinoma | publication | ✔ | | |
-| squamous cell carcinoma | publication | ✔ | | |
+| adenocarcinoma ✔| publication | ✔ | | |
+| squamous cell carcinoma ✔| publication | ✔ | | |
 | melanoma ✔| GSE89438 | ✔ | | |
 | pancreatic cancer ✔| GSE119014 | ✔ | | |
 | liver cancer | publication | ✔ | | |
