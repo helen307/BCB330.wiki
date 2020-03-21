@@ -5,7 +5,7 @@
 | melanoma | GSE89438 | ✔ | | |
 | pancreatic cancer | GSE119014 | ✔ | | |
 | liver cancer | publication | ✔ | | |
-| multiple myeloma | GSE94564 | RAW | | |
+| multiple myeloma ✔ | GSE94564 | RAW | | |
 | lymphoma| GSE92616 | RAW | | |
 | Alzheimer's disease ✔ | GSE48552 | ✔ | | |
 | asthma | GSE85215 | RAW | | |
