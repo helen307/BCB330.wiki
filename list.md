@@ -1,20 +1,20 @@
 # Summary
 ## Agilent
 
-| TISSUE | SERIES | MOVED TO FINAL FOLDER |
+| TISSUE | SERIES | CHECK LIST |
 | ------------- | ------------- | ------------- |
-| bone | GSE28423 | YES |
-| bone marrow| GSE31376 | Very biased |
-| heart | GSE28954 | YES |
-| kidney | GSE28283| YES |
-| lung | GSE48414 | NO |
-| mammary gland | GSE45666 | YES |
-| ovary | GSE48485 | YES |
-| pancreas | GSE43796 | YES |
-| placenta | GSE29100 | YES |
-| prostate | GSE64318 | NO |
-| salivary gland | GSE41268 | YES |
-| skeletal muscle | GSE68224 | ? |
+| bone | GSE28423 | ok, only known |
+| bone marrow| GSE31376 | ok, only known |
+| heart | GSE28954 | novel + known |
+| kidney | GSE28283| novel + known |
+| lung | GSE48414 | novel + known |
+| mammary gland | GSE45666 | novel + known |
+| ovary | GSE48485 | novel + known |
+| pancreas | GSE43796 | novel + known |
+| placenta | GSE29100 | only known |
+| prostate | GSE64318 | too biased |
+| salivary gland | GSE41268 | novel + known |
+| skeletal muscle | GSE68224 | too biased |
 
 ## miR-seq
 
