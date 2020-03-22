@@ -7,12 +7,12 @@
 | bone marrow| GSE31376 | Very biased |
 | heart | GSE28954 | YES |
 | kidney | GSE28283| YES |
-| lung | GSE48414 | |
-| mammary gland | GSE45666 | |
+| lung | GSE48414 | NO |
+| mammary gland | GSE45666 | YES |
 | ovary | GSE48485 | YES |
 | pancreas | GSE43796 | YES |
 | placenta | GSE29100 | YES |
-| prostate | GSE64318 | |
+| prostate | GSE64318 | NO |
 | salivary gland | GSE41268 | YES |
 | skeletal muscle | GSE68224 | ? |
 
