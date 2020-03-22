@@ -1,19 +1,19 @@
 # Summary
 ## Agilent
 
-| TISSUE | SERIES | PROCESSING |
+| TISSUE | SERIES | MOVED TO FINAL FOLDER |
 | ------------- | ------------- | ------------- |
-| bone | GSE28423 | |
-| bone marrow| GSE31376 | |
-| heart | GSE28954 | |
-| kidney | GSE28283| |
+| bone | GSE28423 | YES |
+| bone marrow| GSE31376 | Very biased |
+| heart | GSE28954 | YES |
+| kidney | GSE28283| YES |
 | lung | GSE48414 | |
 | mammary gland | GSE45666 | |
-| ovary | GSE48485 | |
-| pancreas | GSE43796 | |
-| placenta | GSE29100 | |
+| ovary | GSE48485 | YES |
+| pancreas | GSE43796 | YES |
+| placenta | GSE29100 | YES |
 | prostate | GSE64318 | |
-| salivary gland | GSE41268 | |
+| salivary gland | GSE41268 | YES |
 | skeletal muscle | GSE68224 | ? |
 
 ## miR-seq
