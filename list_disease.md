@@ -10,7 +10,7 @@
 | Alzheimer's disease ✔ | GSE48552 | ✔ | | |
 | asthma | GSE85215 | RAW | | |
 | neuroblastoma | 56655 - Agilent |
-| ovarian cancer | GSE103708 - Agilent|
+| ovarian cancer | GSE103708 - Agilent - RAW|
 | hypertension | GSE118578 - Agilent |
 | type 2 diabetes mellitus | GSE68224 - Agilent |
 
