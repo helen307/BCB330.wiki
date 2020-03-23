@@ -1,0 +1,43 @@
+# Project objective
+* Create a **tissue-specific microRNA catalogue**.
+* Implement 3 Functions: 
+  * miRNA + confidence + tissue -> gene
+  * gene + confidence + tissue -> miRNA
+  * miRNA + gene + confidence + tissue -> info about tissue-specificity
+# Paper summarys
+* IID
+* mirDIP v4.1
+# Stage #1: Data collection 
+* Sources: Agilent (microarray), Illumina (miRNA-seq), literature
+## Normal tissues
+| TISSUE | SERIES | novel/known | Source |
+| ------------- | ------------- | ------------- | ------------- |
+| bone | GSE28423 | ok, only known | A |
+| bone marrow| GSE31376 | ok, only known | A |
+| heart | GSE28954 | novel + known | A |
+| kidney | GSE28283| novel + known | A |
+| lung | GSE48414 | novel + known | A |
+| mammary gland | GSE45666 | novel + known | A |
+| ovary | GSE48485 | novel + known | A |
+| pancreas | GSE43796 | novel + known | A |
+| placenta | GSE29100 | only known | A |
+| prostate | GSE64318 | too biased | A |
+| salivary gland | GSE41268 | novel + known | A |
+| adrenal gland | GSE105967/GSE105337 | Hiseq |
+| brain | GSE68189 | RAW | Hiseq |
+| testes | GSE59267 | YES, has ast | Hiseq |
+| adipose tissue | GSE45159 | YES | Hiseq |
+| prostate | GSE88094/GSE88227 | RAW | Hiseq |
+
+* No result for: amygdala, dorso root ganglia, pituitary gland, small intestine, spleen, uterus
+## Disease tissues
+| TISSUE | SERIES | novel/known | Source |
+| ------------- | ------------- | ------------- | ------------- |
+| adenocarcinoma | publication | all novel | |
+| squamous cell carcinoma | publication | |
+| melanoma | GSE89438 | novel/known | |
+| pancreatic cancer|  GSE119014 | novel/known | |
+| liver cancer | publication | novel/known | |
+| multiple myeloma | GSE94564 | RAW | |
+| lymphoma| GSE92616 | RAW | |
+| Alzheimer's disease | GSE48552 | novel/known | |
