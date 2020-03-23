@@ -8,8 +8,8 @@
 * IID
 * mirDIP v4.1
 # Stage #1: Data collection 
-* Sources: 
-  * Agilent (microarray)
+* Three workflows:
+  * [Agilent (microarray)](https://htmlpreview.github.io/?https://github.com/helen307/BCB330/blob/master/heart.nb.html)
   * Illumina (miRNA-seq)
   * Literature
 ## Normal tissues
