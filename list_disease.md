@@ -9,27 +9,27 @@
 | lymphoma| GSE92616 | RAW | | |
 | Alzheimer's disease ✔ | GSE48552 | ✔ | | |
 | asthma | GSE85215 | RAW | | |
+| colorectal cancer | GSE30454 - Hiseq |
+| neuroblastoma | 56655 - Agilent |
+| ovarian cancer | GSE103708 - Agilent|
+| coronary artery disease | GSE64563 - Hiseq|
+| hypertension | GSE118578 - Agilent |
+| type 2 diabetes mellitus | GSE68224 - Agilent |
 
 # Absolutely no results for..
 | TISSUE | SERIES |
 | ------------- | ------------- |
-| glioblastoma multiforme |  |
-| colon carcinoma |  |
-| colorectal cancer |  |
-| stomach carcinoma | |
-| chronic lymphocytic leukemia | |
-| immune system cancer | |
-| neuroblastoma | |
-| ovarian cancer | |
-| prostate carcinoma | |
-| non-small cell lung carcinoma | |
-| breast carcinoma | |
-| urinary bladder cancer | |
-| atherosclerosis | |
-| coronary artery disease | |
-| hypertension | |
-| rheumatoid arthritis | |
-| obstructive lung disease | |
-| schizophrenia | |
-| type 2 diabetes mellitus | |
-| obesity | |
+| glioblastoma multiforme | NONE |
+| colon carcinoma | NONE |
+| stomach carcinoma | NONE |
+| chronic lymphocytic leukemia | NONE |
+| immune system cancer | NONE |
+| prostate carcinoma | NONE |
+| non-small cell lung carcinoma | NONE |
+| breast carcinoma | NONE |
+| urinary bladder cancer | only gallbladder data |
+| atherosclerosis | NONE |
+| rheumatoid arthritis | NONE |
+| obstructive lung disease | NONE |
+| schizophrenia | NONE |
+| obesity | NONE |
