@@ -39,3 +39,5 @@
 * [GDEX](https://github.com/helen307/BCB330/wiki/gdex)
 ## Compare tissue coverage for miR and their targets
 * [Notes](https://github.com/helen307/BCB330/wiki/compare)
+## Report
+* [Final report](https://github.com/helen307/BCB330/wiki/final_report)
