@@ -35,9 +35,9 @@
 | ------------- | ------------- | ------------- | ------------- |
 | adenocarcinoma | publication | all novel | |
 | squamous cell carcinoma | publication | |
-| melanoma | GSE89438 | novel/known | |
-| pancreatic cancer|  GSE119014 | novel/known | |
-| liver cancer | publication | novel/known | |
+| melanoma | GSE89438 | novel/known | Hiseq |
+| pancreatic cancer|  GSE119014 | novel/known | Hiseq |
+| liver cancer | publication | novel/known | Hiseq |
 | multiple myeloma | GSE94564 | RAW | |
 | lymphoma| GSE92616 | RAW | |
-| Alzheimer's disease | GSE48552 | novel/known | |
+| Alzheimer's disease | GSE48552 | novel/known | Hiseq |
