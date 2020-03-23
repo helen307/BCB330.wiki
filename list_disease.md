@@ -9,7 +9,6 @@
 | lymphoma| GSE92616 | RAW | | |
 | Alzheimer's disease ✔ | GSE48552 | ✔ | | |
 | asthma | GSE85215 | RAW | | |
-| colorectal cancer | GSE30454 - Hiseq |
 | neuroblastoma | 56655 - Agilent |
 | ovarian cancer | GSE103708 - Agilent|
 | coronary artery disease | GSE64563 - Hiseq|
@@ -19,6 +18,7 @@
 # Absolutely no results for..
 | TISSUE | SERIES |
 | ------------- | ------------- |
+| colorectal cancer | GSE30454 - Hiseq - RNA, not mir |
 | glioblastoma multiforme | NONE |
 | colon carcinoma | NONE |
 | stomach carcinoma | NONE |
