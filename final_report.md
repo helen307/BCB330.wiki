@@ -15,22 +15,21 @@
 ## Normal tissues
 | TISSUE | SERIES | novel/known | Source |
 | ------------- | ------------- | ------------- | ------------- |
-| bone | GSE28423 | ok, only known | A |
-| bone marrow| GSE31376 | ok, only known | A |
-| heart | GSE28954 | novel + known | A |
-| kidney | GSE28283| novel + known | A |
-| lung | GSE48414 | novel + known | A |
-| mammary gland | GSE45666 | novel + known | A |
-| ovary | GSE48485 | novel + known | A |
-| pancreas | GSE43796 | novel + known | A |
-| placenta | GSE29100 | only known | A |
-| prostate | GSE64318 | too biased | A |
-| salivary gland | GSE41268 | novel + known | A |
+| bone ✔ | GSE28423 | ok, only known | A |
+| bone marrow ✔ | GSE31376 | ok, only known | A |
+| heart ✔ | GSE28954 | novel + known | A |
+| kidney ✔ | GSE28283| novel + known | A |
+| lung ✔ | GSE48414 | novel + known | A |
+| mammary gland ✔ | GSE45666 | novel + known | A |
+| ovary ✔ | GSE48485 | novel + known | A |
+| pancreas ✔ | GSE43796 | novel + known | A |
+| placenta ✔ | GSE29100 | only known | A |
+| prostate ✔ | GSE64318 |  | A |
+| salivary gland ✔ | GSE41268 | novel + known | A |
 | adrenal gland | GSE105967/GSE105337 | Hiseq |
 | brain | GSE68189 | RAW | Hiseq |
 | testes | GSE59267 | YES, has ast | Hiseq |
 | adipose tissue | GSE45159 | YES | Hiseq |
-| prostate | GSE88094/GSE88227 | RAW | Hiseq |
 
 * No result for: amygdala, dorso root ganglia, pituitary gland, small intestine, spleen, uterus
 
