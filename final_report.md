@@ -28,8 +28,8 @@
 | salivary gland ✔ | GSE41268 | novel + known | A |
 | adrenal gland | GSE105967/GSE105337 | Hiseq |
 | brain | GSE68189 | RAW | Hiseq |
-| testes | GSE59267 | YES, has ast | Hiseq |
-| adipose tissue | GSE45159 | YES | Hiseq |
+| testes ✔ | GSE59267 | YES, has ast | Hiseq |
+| adipose tissue ✔ | GSE45159 | YES | Hiseq |
 
 * No result for: amygdala, dorso root ganglia, pituitary gland, small intestine, spleen, uterus
 
