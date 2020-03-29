@@ -130,6 +130,8 @@
   * 0 if both are 0 | one of them is zero
   * 1 iff both are 1
   * ? iff both are ?
+* **STEP #3: Analyze Experimental miR-gene interaction**
+  * Same as miR analysis
 # Major mistakes
 * **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
   * Why: misunderstood the whole process
