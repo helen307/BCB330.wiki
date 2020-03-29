@@ -113,3 +113,18 @@
 * **STEP #1: Graph IID 15 tissues**
 * **STEP #2: Graph miR 15 tissues**
 * **STEP #3: Graph into one**
+# tissue-specific miR-gene - Combined
+* Goal: use IID as reference. Need column 1 as miR, column 2 as gene, the rest of the columns are tissue names.
+
+| miR | gene | tissue 1 | tissue 2 | tissue 3 | ... |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| hsa-let-7a | AAAA | 0 | 1 | ? | ... |
+| hsa-let-7a | AAAA | 0 | 1 | ? | ... |
+
+* **STEP #1: Query genes from mirDIP**
+  * Need to keep track of which miR it is associated with. (modify the api to store this information)
+* **STEP #2: Assignment**
+  * 0 if both are 0 | one of them is zero
+  * 1 iff both are 1
+  * ? iff both are ?
+# Conclusion
