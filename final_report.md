@@ -139,5 +139,7 @@
   * Fixed
 # Next step
 * Final report - due Apr.15
+* Organize all references - extract from my work journal
 * Organize my code - clean up a bit
 * Organize everything learned from this project into a html
+# References
