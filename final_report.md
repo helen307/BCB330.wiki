@@ -60,13 +60,13 @@
 | lung adenocarcinoma | [PMID: 27357447](https://onlinelibrary.wiley.com/doi/full/10.1002/path.4765) | all novel | publication |
 # Analyze tissue-specific miRNA
 ## Combine all processed expression tables
-* STEP #1: Overview of expression tables
+* **STEP #1: Overview of expression tables**
 
 | miR | <tissue name> | number of samples |
 | ------------- | ------------- | ------------- |
 | hsa-let-7a | 2 | 4 |
 
-* STEP #2: Let user define expressivity
+* **STEP #2: Let user define expressivity**
   * Each series have different numbers of samples, can not decide a universal threshold.
   * How does it look like after users defined 
 
@@ -74,7 +74,7 @@
 | ------------- | ------------- |
 | hsa-let-7a | 1 |
 
-* STEP #3: Collapse all defined tables into ONE
+* **STEP #3: Collapse all defined tables into ONE**
   * The template is IID tissue names, downloaded from [IID website](http://iid.ophid.utoronto.ca)
   * miRNA: unique miRNA from all tables
   * Assignment: 0 for NO, 1 for YES, ? for DO NOT KNOW
@@ -131,10 +131,10 @@
   * 1 iff both are 1
   * ? iff both are ?
 # Major mistakes
-* Mistake 1: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
+* **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
   * Why: misunderstood the whole process
   * How I fixed it: considered both expression in mirDIP and IID.
-* Mistake 2: Data processing 
+* **Mistake 2**: Data processing 
   * Agilent data: many mistakes. The main mistake was not having the right definitions.
   * Fixed
 # Next step
