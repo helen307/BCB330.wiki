@@ -5,10 +5,10 @@
   * gene + confidence + tissue -> miRNA
   * miRNA + gene + confidence + tissue -> info about tissue-specificity
 # Paper summarys
-* IID
-* mirDIP v4.1
+* [IID](https://www.ncbi.nlm.nih.gov/pubmed/30407591)
+* [mirDIP v4.1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753284/)
 # Stage #1: Data collection 
-* Three workflows:
+* 3 workflows for 3 data sources:
   * [Agilent (microarray)](https://htmlpreview.github.io/?https://github.com/helen307/BCB330/blob/master/heart.nb.html)
   * Illumina (miRNA-seq)
   * Literature
@@ -79,15 +79,37 @@
 
 | miR | <tissue name #1> | <tissue name #2> | <tissue name #3> | <tissue name #x> | 
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| hsa-let-7a |  | ? | 0 | 1 | ? |
+| hsa-let-7a | 1 | ? | 0 | 1 | ? |
 
 ## Analyze combined tables
-* STEP #1: Add a column and Sum rowise
+* **STEP #1: Add a column and Sum rowise**
   * Biological meaning: what percent of the miRNA is found in what number of tissues? In other words, are the miRNAs tissue-specific or general ones?
   * Result: Most of the miRNAs are tissue-specific. 42% miR only found in 1 tissue, 18% in 2 tissues, 15% in 3 tissues. (Total: 75%)
 
-* STEP #2: Add a row and Sum column wise
+* **STEP #2: Add a row and Sum column wise**
   * Biological meaning: how many miRANs are in each tissue? In other words, are the miRNA normally distributed across tissues? Or some are more tissue specific, if so, in which tissue?
   * Result: more miRNAs are found in testes (14%), Alzheimer's disease (11%)
 
 ## Analyze corresponding genes (using GTEx)
+* **STEP #1: Identifier mapping**
+  * Parameter: 
+     * Ensembl version - GRCh38
+     * Filter - ensembl_gene_id_version
+  * General statistics
+    * Total: 56200 genes
+    * Mapped: 20699
+    * Duplicated: 2
+* **STEP #2: Filter for corresponding genes ONLY**
+  * Use [mirDIP ver.4.1 API](http://ophid.utoronto.ca/mirDIP/) to query for unique gene symbols 
+    * Unique genes: 15536
+  * Unique genes in mirdip genes: 3386
+* **STEP #3: Graph all GTEx gene info**
+  * Result: 73% genes are found in none of the tissues
+* **STEP #4: Graph into one**
+## Analyze using IID
+* As we can see, there are not a lot of tissues I found appear in GTEx, they are mainly healthy tissues.
+  * Tissues not in GTEx but in IID: 
+* Another reason to use IID is because I want to confirm
+* **STEP #1: Graph IID 15 tissues**
+* **STEP #2: Graph miR 15 tissues**
+* **STEP #3: Graph into one**
