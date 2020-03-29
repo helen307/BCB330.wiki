@@ -1,3 +1,6 @@
+# Document objective
+* To outline all the steps involved in the project
+* Challenges are recorded in the work journal
 # Project objective
 * Create a **tissue-specific microRNA catalogue**.
 * Implement 3 Functions: 
@@ -127,4 +130,12 @@
   * 0 if both are 0 | one of them is zero
   * 1 iff both are 1
   * ? iff both are ?
-# Conclusion
+# Major mistakes
+* Mistake 1: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
+  * Why: misunderstood the whole process
+  * How I fixed it: considered both expression in mirDIP and IID.
+* Mistake 2: Data processing 
+  * Agilent data: many mistakes. The main mistake was not having the right definitions.
+  * Fixed
+# Next step
+* Final report
