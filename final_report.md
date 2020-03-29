@@ -138,4 +138,6 @@
   * Agilent data: many mistakes. The main mistake was not having the right definitions.
   * Fixed
 # Next step
-* Final report
+* Final report - due Apr.15
+* Organize my code - clean up a bit
+* Organize everything learned from this project into a html
