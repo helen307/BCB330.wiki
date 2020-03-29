@@ -129,7 +129,7 @@
 * **STEP #2: Assignment**
   * 0 if both are 0 | one of them is zero
   * 1 iff both are 1
-  * ? iff both are ?
+  * ? if both are ? | if one of them is ?
 * **STEP #3: Analyze Experimental miR-gene interaction**
   * Same as miR analysis
 # Major mistakes
