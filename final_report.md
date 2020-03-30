@@ -127,9 +127,19 @@
 * **STEP #1: Query genes from mirDIP**
   * Need to keep track of which miR it is associated with. (modify the api to store this information)
 * **STEP #2: Assignment**
-  * 0 if both are 0 | one of them is zero
-  * 1 iff both are 1
-  * ? if both are ? | if one of them is ?
+
+| miR | gene | interaction |
+| ------------- | ------------- | ------------- |
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
+| 0 | ? | 0 |
+| ? | 0 | 0 |
+| 1 | ? | ? |
+| ? | 1 | ? |
+| ? | ? | ? |
+
 * **STEP #3: Analyze Experimental miR-gene interaction**
   * Same as miR analysis
 # Major mistakes
