@@ -62,7 +62,7 @@
 ## Combine all processed expression tables
 * **STEP #1: Overview of expression tables**
 
-| miR | <tissue name> | number of samples |
+| miR | < tissue name > | number of samples |
 | ------------- | ------------- | ------------- |
 | hsa-let-7a | 2 | 4 |
 
@@ -70,7 +70,7 @@
   * Each series have different numbers of samples, can not decide a universal threshold.
   * How does it look like after users defined 
 
-| miR | <tissue name> | 
+| miR | < tissue name > | 
 | ------------- | ------------- |
 | hsa-let-7a | 1 |
 
