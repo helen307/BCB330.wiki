@@ -92,9 +92,10 @@
   * Biological meaning: how many miRANs are in each tissue? In other words, are the miRNA normally distributed across tissues? Or some are more tissue specific, if so, in which tissue?
   * Result: more miRNAs are found in testes (14%), Alzheimer's disease (11%)
 
-graph 1            |  graph 2
-:-------------------------:|:-------------------------:
-<img src="https://github.com/helen307/BCB330/blob/master/images/mir-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/mir-2.png" width="500" height="300" />
+graph 1            |  graph 2 | graph 3: mir pie
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/mir-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/mir-2.png" width="500" height="300" />|<img src="https://github.com/helen307/BCB330/blob/master/images/label_mir_pie.png" width="500" height="300" /> 
+
 
 ## Analyze corresponding genes (using GTEx)
 * **STEP #1: Identifier mapping**
@@ -113,9 +114,9 @@ graph 1            |  graph 2
   * Result: 73% genes are found in none of the tissues
 * **STEP #4: Graph into one**
 
-graph 1            |  graph 2
-:-------------------------:|:-------------------------:
-<img src="https://github.com/helen307/BCB330/blob/master/images/pre-mod-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/pre-2.png" width="500" height="300" />
+graph 1            |  graph 2 | graph 3: getx pie
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/pre-mod-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/pre-2.png" width="500" height="300" /> |<img src="https://github.com/helen307/BCB330/blob/master/images/label_gtex_pie.png" width="500" height="300" /> 
 
 ## Analyze using IID
 * As we can see, there are not a lot of tissues I found appear in GTEx, they are mainly healthy tissues.
@@ -125,9 +126,9 @@ graph 1            |  graph 2
 * **STEP #2: Graph miR 15 tissues**
 * **STEP #3: Graph into one**
 
-graph 1            |  graph 2
-:-------------------------:|:-------------------------:
-/ |  <img src="https://github.com/helen307/BCB330/blob/master/images/iid2.png" width="500" height="300" /> 
+graph 1            |  graph 2 | graph 3: iid pie
+:-------------------------:|:-------------------------:|:-------------------------:
+/ |  <img src="https://github.com/helen307/BCB330/blob/master/images/iid2.png" width="500" height="300" />  | <img src="https://github.com/helen307/BCB330/blob/master/images/label_iid_pie.png" width="500" height="300" />
 
 # tissue-specific miR-gene - Combined
 * Goal: use IID as reference. Need column 1 as miR, column 2 as gene, the rest of the columns are tissue names.
@@ -162,9 +163,9 @@ graph 1            |  graph 2
 * **STEP #3: Analyze Experimental miR-gene interaction**
   * Same as miR analysis
 
-graph 1            |  graph 2 | graph 3: overall pie
+graph 1            |  graph 2 | graph 3: final pie
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" />  | <img src="https://github.com/helen307/BCB330/blob/master/images/15-tissue-pie.png" width="500" height="300" />
+<img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" />  | <img src="https://github.com/helen307/BCB330/blob/master/images/post-pie.png" width="500" height="300" />
 
 # Major mistakes
 * **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
