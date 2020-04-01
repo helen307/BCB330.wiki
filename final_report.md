@@ -162,9 +162,9 @@ graph 1            |  graph 2
 * **STEP #3: Analyze Experimental miR-gene interaction**
   * Same as miR analysis
 
-graph 1            |  graph 2
-:-------------------------:|:-------------------------:
-<img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" /> 
+graph 1            |  graph 2 | graph 3: overall pie
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" />  | <img src="https://github.com/helen307/BCB330/blob/master/images/15-tissue-pie.png" width="500" height="300" />
 
 # Major mistakes
 * **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
