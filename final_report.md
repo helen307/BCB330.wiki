@@ -115,7 +115,7 @@ graph 1            |  graph 2
 
 graph 1            |  graph 2
 :-------------------------:|:-------------------------:
-<img src="https://github.com/helen307/BCB330/blob/master/images/pre-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/pre-2.png" width="500" height="300" />
+<img src="https://github.com/helen307/BCB330/blob/master/images/pre-mod-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/pre-2.png" width="500" height="300" />
 
 ## Analyze using IID
 * As we can see, there are not a lot of tissues I found appear in GTEx, they are mainly healthy tissues.
