@@ -88,10 +88,13 @@
 * **STEP #1: Add a column and Sum rowise**
   * Biological meaning: what percent of the miRNA is found in what number of tissues? In other words, are the miRNAs tissue-specific or general ones?
   * Result: Most of the miRNAs are tissue-specific. 42% miR only found in 1 tissue, 18% in 2 tissues, 15% in 3 tissues. (Total: 75%)
-
 * **STEP #2: Add a row and Sum column wise**
   * Biological meaning: how many miRANs are in each tissue? In other words, are the miRNA normally distributed across tissues? Or some are more tissue specific, if so, in which tissue?
   * Result: more miRNAs are found in testes (14%), Alzheimer's disease (11%)
+
+graph 1            |  graph 2
+:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/mir-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/mir-2.png" width="500" height="300" />
 
 ## Analyze corresponding genes (using GTEx)
 * **STEP #1: Identifier mapping**
@@ -109,6 +112,11 @@
 * **STEP #3: Graph all GTEx gene info**
   * Result: 73% genes are found in none of the tissues
 * **STEP #4: Graph into one**
+
+graph 1            |  graph 2
+:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/pre-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/pre-2.png" width="500" height="300" />
+
 ## Analyze using IID
 * As we can see, there are not a lot of tissues I found appear in GTEx, they are mainly healthy tissues.
   * Tissues not in GTEx but in IID: 
@@ -116,6 +124,11 @@
 * **STEP #1: Graph IID 15 tissues**
 * **STEP #2: Graph miR 15 tissues**
 * **STEP #3: Graph into one**
+
+graph 1            |  graph 2
+:-------------------------:|:-------------------------:
+/ |  <img src="https://github.com/helen307/BCB330/blob/master/images/iid2.png" width="500" height="300" /> 
+
 # tissue-specific miR-gene - Combined
 * Goal: use IID as reference. Need column 1 as miR, column 2 as gene, the rest of the columns are tissue names.
 
@@ -148,6 +161,11 @@
 
 * **STEP #3: Analyze Experimental miR-gene interaction**
   * Same as miR analysis
+
+graph 1            |  graph 2
+:-------------------------:|:-------------------------:
+<img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" /> 
+
 # Major mistakes
 * **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
   * Why: misunderstood the whole process
