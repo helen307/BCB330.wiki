@@ -166,6 +166,10 @@ graph 1            |  graph 2 | graph 3: iid pie
 graph 1            |  graph 2 | graph 3: final pie
 :-------------------------:|:-------------------------:|:-------------------------:
 <img src="https://github.com/helen307/BCB330/blob/master/images/post-1.png" width="500" height="300" />  |  <img src="https://github.com/helen307/BCB330/blob/master/images/post-2.png" width="500" height="300" />  | <img src="https://github.com/helen307/BCB330/blob/master/images/post-pie.png" width="500" height="300" />
+# All tables displayed by shiny app
+* My local: http://127.0.0.1:5713
+* Use the search bar to search for the miRNA, will select specific rows.
+* Only 15 tissues, so no need to search for columns, already displayed.
 
 # Major mistakes
 * **Mistake 1**: when integrating with mirDIP, I just copy and pasted to the mirDIP table.
