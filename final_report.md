@@ -7,7 +7,7 @@
   * miRNA + confidence + tissue -> gene
   * gene + confidence + tissue -> miRNA
   * miRNA + gene + confidence + tissue -> info about tissue-specificity
-# Paper summarys
+# Main Papers
 * [IID](https://www.ncbi.nlm.nih.gov/pubmed/30407591)
 * [mirDIP v4.1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753284/)
 # Stage #1: Data collection 
