@@ -12,7 +12,7 @@
 * [mirDIP v4.1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753284/)
 # Stage #1: Data collection 
 * 3 workflows for 3 data sources:
-  * [Agilent (microarray)](https://htmlpreview.github.io/?https://github.com/helen307/BCB330/blob/master/heart.nb.html)
+  * Agilent (microarray)
   * Illumina (miRNA-seq)
   * Literature
 ## Normal tissues
