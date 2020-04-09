@@ -184,3 +184,4 @@ graph 1            |  graph 2 | graph 3: final pie
 * Organize my code - clean up a bit
 * Organize everything learned from this project into a html
 # References
+* In R bib text
