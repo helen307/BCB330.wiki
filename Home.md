@@ -1,4 +1,6 @@
 # BCB330 Journal
+## GIT
+* [Revert](https://github.com/helen307/BCB330/wiki/revert)
 ## General Notes
 * [Expression Data Background](https://github.com/helen307/BCB330/wiki/background_1)
 * [Background Correction](https://github.com/helen307/BCB330/wiki/background_correction)
