@@ -1,4 +1,5 @@
 # BCB330 Journal
+My own notes, to keep track of what I am doing.
 ## GIT
 * [Revert](https://github.com/helen307/BCB330/wiki/revert)
 ## General Notes
