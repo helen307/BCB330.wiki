@@ -44,3 +44,5 @@ My own notes, to keep track of what I am doing.
 * [Notes](https://github.com/helen307/BCB330/wiki/compare)
 ## Report
 * [Final report](https://github.com/helen307/BCB330/wiki/final_report)
+## 2020 summer tasks
+* [New Tasks](https://github.com/helen307/BCB330/wiki/new_tasks)
