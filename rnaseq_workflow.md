@@ -29,7 +29,7 @@
   * It needs adapter sequence as input
   * Igor suggested Kallisto to create quartile cutoffs for raw data. And if the data is processed, use quartile cutoffs directly.
 * Try [Kallisto](https://www.jianshu.com/p/4601374fbb9f)
-  * Download it on cluster using [git](https://pachterlab.github.io/kallisto/source)
+  * Download it on cluster: `conda install -c bioconda kallisto `
     * Install `cmake` form [here](https://geeksww.com/tutorials/operating_systems/linux/installation/downloading_compiling_and_installing_cmake_on_linux.php)
   * "Analyze miRNAs separately because pseudoalignment requires reducing k-mer size in the Target-DeBruijn Graph (TDBG) to miRNA sequence lengths (ranging from 16–22) which can increase path ambiguities" [source](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5553089/)
     * How to change k-mer? - During indexing, use flag `-k`
